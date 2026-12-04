@@ -1,6 +1,10 @@
 ok time to pull up somw memories 😭
 (newest top, scroll down for older ones)
 
+<img width="2048" height="2048" alt="1000211614" src="https://github.com/user-attachments/assets/ae801b38-f537-4894-818d-5e15e764731d" />
+kim nakahuya full body 
+
+
 <img width="2048" height="2048" alt="1000187638" src="https://github.com/user-attachments/assets/9ba98f93-0a23-4f2c-9ba1-9ed1ae7a8320" />
 hi danganronpa me
 
